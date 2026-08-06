@@ -79,6 +79,8 @@ RUN set -e; \
 # Copy nginx configuration
 COPY nginx.conf /etc/nginx/nginx.conf
 COPY block.conf /etc/nginx/block.conf
+COPY gzip.conf /etc/nginx/gzip.conf
+COPY robots.txt /etc/nginx/robots.txt
 
 # Copy supervisor configuration
 COPY supervisord.conf /etc/supervisor/conf.d/supervisord.conf
