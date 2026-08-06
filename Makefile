@@ -86,7 +86,7 @@ health:
 	@$(RUNTIME) ps --filter "name=$(CONTAINER)" --format "table {{.Names}}\t{{.Status}}"
 	@echo ""
 	@echo "Testing endpoints..."
-	@curl -s http://localhost:8080/hello || echo " (not responding)"
+	@curl -s -H "Host: apps.homemadebycvg.local" http://localhost:8080/hello || echo " (not responding)"
 
 # Submodules Management
 
