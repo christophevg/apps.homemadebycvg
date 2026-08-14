@@ -10,9 +10,6 @@
 [submodule "oatk"]
 	path = oatk
 	url = https://github.com/christophevg/oatk
-[submodule "homemadebycvg"]
-	path = homemadebycvg
-	url = https://github.com/christophevg/homemadebycvg.com.git
 [submodule "getijden"]
 	path = getijden
 	url = https://github.com/christophevg/getijden
