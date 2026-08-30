@@ -38,7 +38,6 @@ All apps are bundled into a **single container image** with:
 | Hostname | App |
 |----------|-----|
 | `hello.app.homemadebycvg.com` | hello |
-| `nationofpositivity.com` | nationofpositivity |
 | `homemadebycvg.com` | homemadebycvg.com |
 | `getijden.app.homemadebycvg.com` | getijden |
 | `letmelearn.app.homemadebycvg.com` | letmelearn |

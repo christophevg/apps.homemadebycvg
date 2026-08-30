@@ -13,9 +13,6 @@
 [submodule "getijden"]
 	path = getijden
 	url = https://github.com/christophevg/getijden
-[submodule "nationofpositivity"]
-	path = nationofpositivity
-	url = git@github.com:christophevg/nationofpositivity.git
 [submodule "homemadebycvg"]
 	path = homemadebycvg
 	url = https://github.com/christophevg/homemadebycvg.com

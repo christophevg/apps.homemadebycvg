@@ -17,19 +17,6 @@ apps:
       The obligatory `hello world` example, serving
       a basic, plain [Flask](https://flask.palletsprojects.com) app.
 
-  nationofpositivity:
-    title: Nation of Positivity
-    hostname: nationofpositivity.com
-    local: nationofpositivity.local:8080
-    image: /images/nationofpositivity.svg
-    description: |
-      Geef het geschenk van _positiviteit_! In de Nation of Positivity vind je
-      tal van kleine leuke attenties. Allemaal gepersonaliseerd en bedoeld om
-      jouw positiviteit aan iemand anders te kunnen schenken.
-      Met Nation of Positivity bied ik mijn atelier en eigen werk aan in een
-      kleine online shop. Met liefde gemaakt om met veel liefde te geven. Samen
-      zorgen voor wat meer positiviteit in de wereld.
-
   homemade:
     title: Homemade By CVG
     hostname: homemadebycvg.com
