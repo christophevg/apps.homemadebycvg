@@ -86,7 +86,14 @@ health:
 	@$(RUNTIME) ps --filter "name=$(CONTAINER)" --format "table {{.Names}}\t{{.Status}}"
 	@echo ""
 	@echo "Testing endpoints..."
-	@curl -s -H "Host: apps.homemadebycvg.local" http://localhost:8080/hello || echo " (not responding)"
+	@counter=1; \
+	while IFS="|" read -r title host url pattern; do \
+		[ -z "$$title" ] && continue; \
+		printf "$$counter. $$title: "; \
+		curl -s -H "Host: $$host" "http://localhost:8080$$url" | grep -q "$$pattern" && printf "✅\n" || printf "❌\n"; \
+		counter=$$((counter + 1)); \
+	done < health.txt
+	@printf "\n"
 
 # Submodules Management
 
