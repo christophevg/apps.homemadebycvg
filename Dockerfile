@@ -24,7 +24,6 @@ WORKDIR /app
 # Copy all app source code first (needed for their requirements files)
 COPY frontpage/ /app/apps/frontpage
 COPY hello/ /app/apps/hello/
-COPY parking/ /app/apps/parking/
 COPY nationofpositivity/ /app/apps/nationofpositivity/
 COPY homemadebycvg/ /app/apps/homemadebycvg/
 COPY getijden/ /app/apps/getijden/
@@ -51,7 +50,7 @@ RUN pip install --root-user-action=ignore uv
 # Install each app's dependencies from their requirements files
 # Prefer requirements.base.txt (clean deps) over requirements.txt (frozen with all transitive deps)
 RUN set -e; \
-  for app in hello parking nationofpositivity homemadebycvg getijden letmelearn howifeel oatk; do \
+  for app in hello nationofpositivity homemadebycvg getijden letmelearn howifeel oatk; do \
     echo "Installing dependencies for $app..."; \
     if [ -f /app/apps/$app/requirements.base.txt ]; then \
         pip install --root-user-action=ignore --no-cache-dir -r /app/apps/$app/requirements.base.txt; \

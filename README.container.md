@@ -38,8 +38,6 @@ All apps are bundled into a **single container image** with:
 | Hostname | App |
 |----------|-----|
 | `hello.app.homemadebycvg.com` | hello |
-| `parking.app.homemadebycvg.com` | parking |
-| `archiku.com` | parking |
 | `nationofpositivity.com` | nationofpositivity |
 | `homemadebycvg.com` | homemadebycvg.com |
 | `getijden.app.homemadebycvg.com` | getijden |
