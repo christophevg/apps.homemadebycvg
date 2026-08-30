@@ -1,4 +1,5 @@
--include ~/.claude/Makefile
+YOKER_FROM=../yoker
+-include ~/.yoker/Makefile
 
 .PHONY: build run stop logs clean shell frontpage
 
