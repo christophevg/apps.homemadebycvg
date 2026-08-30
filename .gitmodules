@@ -16,3 +16,6 @@
 [submodule "homemadebycvg"]
 	path = homemadebycvg
 	url = https://github.com/christophevg/homemadebycvg.com
+[submodule "roomz"]
+	path = roomz
+	url = https://github.com/christophevg/roomz.git
