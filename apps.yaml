@@ -10,7 +10,7 @@ apps:
 
   hello:
     path: /hello
-    hostname: hello.app.homemadebycvg.com
+    hostname: hello.homemadebycvg.com
     local: hello.app.homemadebycvg.local:8080
     image: /images/hello.png
     description: |
@@ -30,7 +30,7 @@ apps:
 
   roomz:
     title: Roomz
-    hostname: roomz.app.homemadebycvg.com
+    hostname: roomz.homemadebycvg.com
     local: roomz.app.homemadebycvg.local:8080
     github: christophevg/roomz
     docs: https://roomz.readthedocs.io
@@ -40,7 +40,7 @@ apps:
 
   getijden:
     title: Getijden
-    hostname: getijden.app.homemadebycvg.com
+    hostname: getijden.homemadebycvg.com
     local: getijden.app.homemadebycvg.local:8080
     github: christophevg/getijden
     image: /images/getijden.png
@@ -50,7 +50,7 @@ apps:
 
   letmelearn:
     title: Let me Learn
-    hostname: letmelearn.app.homemadebycvg.com
+    hostname: letmelearn.homemadebycvg.com
     local: letmelearn.app.homemadebycvg.local:8080
     github: christophevg/letmelearn
     image: /images/letmelearn.png
@@ -63,7 +63,7 @@ apps:
 
   baseweb-demo:
     title: Baseweb Demo
-    hostname: baseweb-demo.app.homemadebycvg.com
+    hostname: baseweb-demo.homemadebycvg.com
     local: baseweb-demo.app.homemadebycvg.local:8080
     github: christophevg/baseweb-demo
     docs: https://baseweb.readthedocs.io
@@ -77,7 +77,7 @@ apps:
 
   howifeel:
     title: How I Feel
-    hostname: howifeel.app.homemadebycvg.com
+    hostname: howifeel.homemadebycvg.com
     local: howifeel.app.homemadebycvg.local:8080
     github: christophevg/howifeel
     image: /images/howifeel.png
@@ -89,7 +89,7 @@ apps:
 
   oatk-demo:
     title: OAuthToolKit Demo
-    hostname: oatk-demo.app.homemadebycvg.com
+    hostname: oatk-demo.homemadebycvg.com
     local: oatk-demo.app.homemadebycvg.local:8080
     github: christophevg/oatk
     image: /images/oatk-demo.png
