@@ -11,7 +11,7 @@ apps:
   hello:
     path: /hello
     hostname: hello.homemadebycvg.com
-    local: hello.app.homemadebycvg.local:8080
+    local: hello.homemadebycvg.local:8080
     image: /images/hello.png
     description: |
       The obligatory `hello world` example, serving
@@ -31,7 +31,7 @@ apps:
   roomz:
     title: Roomz
     hostname: roomz.homemadebycvg.com
-    local: roomz.app.homemadebycvg.local:8080
+    local: roomz.homemadebycvg.local:8080
     github: christophevg/roomz
     docs: https://roomz.readthedocs.io
     image: /images/roomz.png
@@ -41,7 +41,7 @@ apps:
   getijden:
     title: Getijden
     hostname: getijden.homemadebycvg.com
-    local: getijden.app.homemadebycvg.local:8080
+    local: getijden.homemadebycvg.local:8080
     github: christophevg/getijden
     image: /images/getijden.png
     description: |
@@ -51,7 +51,7 @@ apps:
   letmelearn:
     title: Let me Learn
     hostname: letmelearn.homemadebycvg.com
-    local: letmelearn.app.homemadebycvg.local:8080
+    local: letmelearn.homemadebycvg.local:8080
     github: christophevg/letmelearn
     image: /images/letmelearn.png
     description: |
@@ -64,7 +64,7 @@ apps:
   baseweb-demo:
     title: Baseweb Demo
     hostname: baseweb-demo.homemadebycvg.com
-    local: baseweb-demo.app.homemadebycvg.local:8080
+    local: baseweb-demo.homemadebycvg.local:8080
     github: christophevg/baseweb-demo
     docs: https://baseweb.readthedocs.io
     image: /images/baseweb-demo.png
@@ -78,7 +78,7 @@ apps:
   howifeel:
     title: How I Feel
     hostname: howifeel.homemadebycvg.com
-    local: howifeel.app.homemadebycvg.local:8080
+    local: howifeel.homemadebycvg.local:8080
     github: christophevg/howifeel
     image: /images/howifeel.png
     description: |
@@ -90,7 +90,7 @@ apps:
   oatk-demo:
     title: OAuthToolKit Demo
     hostname: oatk-demo.homemadebycvg.com
-    local: oatk-demo.app.homemadebycvg.local:8080
+    local: oatk-demo.homemadebycvg.local:8080
     github: christophevg/oatk
     image: /images/oatk-demo.png
     description: |

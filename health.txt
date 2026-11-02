@@ -1,8 +1,8 @@
 /hello|apps.homemadebycvg.local|/hello|👋 Hello!
 homemade|homemadebycvg.local||<title>Homemade by CVG</title>
-roomz|roomz.app.homemadebycvg.local||<title>roomz </title>
-getijden|getijden.app.homemadebycvg.local||<title>Getijden</title>
-letmelearn|letmelearn.app.homemadebycvg.local||<title>Let me Learn </title>
-baseweb-demo|baseweb-demo.app.homemadebycvg.local||<title>baseweb demo </title>
-howifeel|howifeel.app.homemadebycvg.local||<title>How I Feel</title>
-oatk|oatk-demo.app.homemadebycvg.local||<div id="landing">
+roomz|roomz.homemadebycvg.local||<title>roomz </title>
+getijden|getijden.homemadebycvg.local||<title>Getijden</title>
+letmelearn|letmelearn.homemadebycvg.local||<title>Let me Learn </title>
+baseweb-demo|baseweb-demo.homemadebycvg.local||<title>baseweb demo </title>
+howifeel|howifeel.homemadebycvg.local||<title>How I Feel</title>
+oatk|oatk-demo.homemadebycvg.local||<div id="landing">
